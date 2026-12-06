@@ -1,0 +1,14 @@
+feature,F_stat,p_value,eta_squared
+flavanoids,233.9259,0.0,0.7278
+proline,207.9204,0.0,0.7038
+od280/od315_of_diluted_wines,189.9723,0.0,0.6847
+alcohol,135.0776,0.0,0.6069
+color_intensity,120.664,0.0,0.5797
+hue,101.3168,0.0,0.5366
+total_phenols,93.733,0.0,0.5172
+malic_acid,36.9434,0.0,0.2969
+alcalinity_of_ash,35.7716,0.0,0.2902
+proanthocyanins,30.2714,0.0,0.257
+nonflavanoid_phenols,27.5754,0.0,0.2396
+ash,13.3129,0.0,0.1321
+magnesium,12.4296,0.0,0.1244

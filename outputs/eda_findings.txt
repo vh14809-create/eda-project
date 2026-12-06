@@ -1,0 +1,43 @@
+Shape: 178 rows x 14 columns
+
+Missing values: 0 | Duplicate rows: 0
+
+Class balance:
+cultivar
+Cultivar 1    71
+Cultivar 0    59
+Cultivar 2    48
+
+Most skewed features:
+magnesium          1.10
+malic_acid         1.04
+color_intensity    0.87
+
+Outlier counts (IQR) - top 3:
+magnesium            4
+alcalinity_of_ash    4
+color_intensity      4
+
+Strongest correlated pairs:
+flavanoids                    total_phenols    0.865
+od280/od315_of_diluted_wines  flavanoids       0.787
+                              total_phenols    0.700
+proanthocyanins               flavanoids       0.653
+proline                       alcohol          0.644
+
+Top factors separating cultivars (eta-squared = share of variance explained by cultivar):
+                     feature   F_stat  eta_squared
+                  flavanoids 233.9259       0.7278
+                     proline 207.9204       0.7038
+od280/od315_of_diluted_wines 189.9723       0.6847
+                     alcohol 135.0776       0.6069
+             color_intensity 120.6640       0.5797
+
+PCA: first two components explain 55.4% of variance
+
+Group means of top factors:
+            flavanoids  proline  od280/od315_of_diluted_wines  alcohol
+cultivar                                                              
+Cultivar 0        2.98  1115.71                          3.16    13.74
+Cultivar 1        2.08   519.51                          2.79    12.28
+Cultivar 2        0.78   629.90                          1.68    13.15
